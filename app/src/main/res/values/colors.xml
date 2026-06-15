@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="calc_background">#000000</color>
+    <color name="num_button_bg">#333333</color>
+
+    <color name="op_button_bg">#FF9F0A</color>
+    <color name="func_button_bg">#A5A5A5</color>
+
+
+    <color name="text_white">#FFFFFFFF</color>
+    <color name="text_black">#000000</color>
+
+
+</resources>
